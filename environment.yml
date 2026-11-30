@@ -1,0 +1,14 @@
+name: amp-omics-demo
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  - biopython
+  - numpy
+  - pandas
+  - scipy
+  - pytest
+  - r-base
+  - bioconductor-deseq2
